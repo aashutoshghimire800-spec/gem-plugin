@@ -1,0 +1,5 @@
+# GemPlugin messages
+prefix: "<gray>[<gold>Gems</gold>]</gray> "
+no-permission: "<red>You do not have permission!</red>"
+ability-cooldown: "<red>Ability is still on cooldown!</red>"
+gem-upgraded: "<green>Your gem has been upgraded!</green>"

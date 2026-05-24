@@ -1,0 +1,18 @@
+name: GemPlugin
+version: '${version}'
+main: com.freelancer.gemplugin.GemPlugin
+api-version: '1.21'
+author: Freelancer
+commands:
+  ability:
+    description: Use a gem ability
+    usage: /ability <1|2> use
+  bind:
+    description: Bind an ability to an action
+    usage: /bind <ability1|ability2> <action>
+  gem:
+    description: Debug command for gems
+    permission: gemplugin.admin
+permissions:
+  gemplugin.admin:
+    default: op

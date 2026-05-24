@@ -1,0 +1,17 @@
+com\freelancer\gemplugin\commands\BindCommand.class
+com\freelancer\gemplugin\manager\AbilityManager$2.class
+com\freelancer\gemplugin\manager\AbilityManager$3.class
+com\freelancer\gemplugin\manager\GemManager.class
+com\freelancer\gemplugin\gems\GemType.class
+com\freelancer\gemplugin\manager\AbilityManager$4.class
+com\freelancer\gemplugin\manager\AbilityManager.class
+com\freelancer\gemplugin\commands\GemCommand.class
+com\freelancer\gemplugin\manager\GemManager$1.class
+com\freelancer\gemplugin\manager\BindingManager.class
+com\freelancer\gemplugin\listeners\GemListener.class
+com\freelancer\gemplugin\manager\AbilityManager$5.class
+com\freelancer\gemplugin\listeners\GemListener$1.class
+com\freelancer\gemplugin\commands\AbilityCommand.class
+com\freelancer\gemplugin\manager\AbilityManager$1.class
+com\freelancer\gemplugin\manager\AbilityManager$6.class
+com\freelancer\gemplugin\GemPlugin.class

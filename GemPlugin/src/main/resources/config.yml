@@ -1,0 +1,5 @@
+# GemPlugin configuration
+# Placeholder for future settings
+settings:
+  enable-crazy-particles: true
+  cooldown-actionbar: true
